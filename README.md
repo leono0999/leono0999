@@ -26,8 +26,8 @@ Relational database design and analytics capstone: normalized schema design, ent
 
 ## 📜 Certifications
 
-- Meta Data Engineer Professional Certificate
-- Excel for Business — Macquarie University
+- Meta Database Engineer Professional Certificate 
+- Excel Skills for Business Specialization -Macquarie University
 - PL-300: Microsoft Power BI Data Analyst *(in progress)*
 
 ## 📫 Let's connect
